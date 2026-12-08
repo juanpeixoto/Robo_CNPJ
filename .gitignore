@@ -1,0 +1,28 @@
+# Sessao persistente do WhatsApp Web (cookies/login — NUNCA versionar)
+whatsapp_session/
+
+# Banco de dados, backups locais e planilhas operacionais com dados de contatos
+Contatos_Oficiais.db
+*.db-journal
+*.db-wal
+*.db-shm
+backups/
+Contatos_CRM.xlsx
+Contatos_CRM_pendente.xlsx
+Contatos_CRM_pendente_*.xlsx
+.Contatos_CRM.tmp.xlsx
+~$*.xlsx
+PyWhatKit_DB.txt
+
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base bruta da Receita Federal (~17 GB)
+Dados_Receita/
+
+# Arquivos temporarios do sistema operacional
+.DS_Store
+Thumbs.db
